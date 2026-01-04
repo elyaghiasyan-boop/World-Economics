@@ -1,0 +1,91 @@
+import os
+import math
+import random
+from pathlib import Path
+import asyncio
+import sqlite3
+
+import numpy as np
+import pandas as pd
+from scipy import stats as sp_stats
+
+# ----------------- Indicator Data -----------------
+indicator_data = """
+Indicator,Frequency,Category,Latest Value,Unit
+Working-Age Population (15–64),Yearly,Demographics,65.07,%
+Tourism Expenditures (% of Imports),Yearly,Tourism,6.02,%
+Current Account Balance,Yearly,Economy,N/A,%
+Youth Population (0–14),Yearly,Demographics,24.73,%
+Government Debt,Yearly,Economy,N/A,%
+Elderly Population (65+),Yearly,Demographics,10.2,%
+Total Exports,Yearly,Trade,32305.33,B USD
+Total Imports,Yearly,Trade,31323.93,B USD
+Armed Forces Personnel,Yearly,Military,27.41,M People
+Surface Area,Yearly,Geography,140.42,M Square Kilometers
+Net Migration,Yearly,Demographics,0.0,People
+"""
+
+from io import StringIO
+df_indicators = pd.read_csv(StringIO(indicator_data))
+
+# ----------------- Data Cleaning -----------------
+def parse_value(value, unit):
+    if isinstance(value, str):
+        if value.upper() == "N/A":
+            return np.nan
+        # Convert Millions
+        if "M" in unit:
+            return float(value) * 1e6
+        # Convert Billions
+        if "B" in unit:
+            return float(value) * 1e9
+        # Percent
+        if "%" in unit:
+            return float(value)
+    return float(value)
+
+df_indicators['Latest Value Clean'] = df_indicators.apply(lambda row: parse_value(row['Latest Value'], row['Unit']), axis=1)
+
+# ----------------- Advanced Math -----------------
+# Summary statistics
+df_indicators['Z-score'] = (df_indicators['Latest Value Clean'] - df_indicators['Latest Value Clean'].mean()) / df_indicators['Latest Value Clean'].std()
+df_indicators['Log Value'] = np.log(df_indicators['Latest Value Clean'].replace(0, np.nan))
+
+# Randomized simulations
+async def simulate_indicators(df):
+    await asyncio.sleep(0)
+    df['Sim Normal'] = df['Latest Value Clean'] + np.random.normal(0, df['Latest Value Clean'].std(), len(df))
+    df['Sim Uniform'] = df['Latest Value Clean'] * np.random.uniform(0.95, 1.05, len(df))
+    df['Sim Exponential'] = np.random.exponential(scale=df['Latest Value Clean'].replace(0,np.nan).fillna(1), size=len(df))
+    return df
+
+# SQLite Storage
+def save_indicators_sqlite(df, db_name="economic_data.db", table_name="indicators"):
+    conn = sqlite3.connect(db_name)
+    df.to_sql(table_name, conn, if_exists="replace", index=False)
+    conn.commit()
+    conn.close()
+    print(f"Indicator data saved to SQLite database '{db_name}' in table '{table_name}'.")
+
+# Async main
+async def main():
+    df_sim = await simulate_indicators(df_indicators)
+    
+    # Descriptive stats
+    print("===== Summary Statistics =====")
+    print(df_sim[['Indicator','Latest Value Clean','Z-score','Log Value']])
+    
+    # Random sample
+    print("\n===== Random Sample =====")
+    print(df_sim.sample(3)[['Indicator','Latest Value Clean','Sim Normal','Sim Exponential']])
+    
+    # Save to CSV
+    csv_file = Path("indicator_analysis.csv")
+    df_sim.to_csv(csv_file,index=False)
+    print(f"\nCSV results saved to {csv_file.resolve()}")
+    
+    # Save to SQLite
+    save_indicators_sqlite(df_sim)
+
+if __name__ == "__main__":
+    asyncio.run(main())

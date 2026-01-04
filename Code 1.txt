@@ -1,0 +1,145 @@
+import os
+import math
+import random
+from pathlib import Path
+import asyncio
+import sqlite3
+
+import numpy as np
+import pandas as pd
+from scipy import stats as sp_stats
+
+# ----------------- Sample Data -----------------
+data = """
+COUNTRY,GDP ($B),GDP GROWTH,UNEMPLOYMENT,INFLATION,POPULATION
+United States,29185,2.8%,4.1%,2.9%,340M
+China,18744,5.0%,4.6%,0.2%,1409M
+Germany,4660,-0.2%,3.4%,2.3%,84M
+Japan,4026,0.1%,2.6%,2.7%,124M
+India,3913,6.5%,4.2%,5.0%,1451M
+United Kingdom,3644,1.1%,4.1%,3.3%,69M
+France,3162,1.2%,7.4%,2.0%,69M
+Italy,2373,0.7%,6.8%,1.0%,59M
+Canada,2241,1.5%,6.5%,2.4%,41M
+Brazil,2179,3.4%,7.6%,4.4%,212M
+"""  # truncated, expand as needed
+
+from io import StringIO
+df = pd.read_csv(StringIO(data))
+
+# ----------------- Data Cleaning -----------------
+def clean_percent(x):
+    if isinstance(x, str):
+        return float(x.replace('%','').replace('N/A','nan'))
+    return x
+
+def clean_population(x):
+    if isinstance(x, str):
+        if 'M' in x:
+            return float(x.replace('M','')) * 1e6
+        elif 'B' in x:
+            return float(x.replace('B','')) * 1e9
+    return x
+
+df['GDP GROWTH'] = df['GDP GROWTH'].apply(clean_percent)
+df['UNEMPLOYMENT'] = df['UNEMPLOYMENT'].apply(clean_percent)
+df['INFLATION'] = df['INFLATION'].apply(clean_percent)
+df['POPULATION'] = df['POPULATION'].apply(clean_population)
+df['GDP ($B)'] = df['GDP ($B)'].astype(float) * 1e9
+
+# ----------------- Advanced Math -----------------
+df['GDP per Capita'] = df['GDP ($B)'] / df['POPULATION']
+df['Log GDP'] = np.log(df['GDP ($B)'])
+df['Log Population'] = np.log(df['POPULATION'])
+df['Log GDP per Capita'] = np.log(df['GDP per Capita'])
+df['GDP per Capita Growth'] = df['GDP per Capita'].pct_change().fillna(0)
+df['Cumulative GDP Growth'] = (1 + df['GDP GROWTH']/100).cumprod() - 1
+
+# Descriptive stats
+df['GDP Z'] = (df['GDP ($B)'] - df['GDP ($B)'].mean()) / df['GDP ($B)'].std()
+df['GDP per Capita Z'] = (df['GDP per Capita'] - df['GDP per Capita'].mean()) / df['GDP per Capita'].std()
+df['GDP per Capita CV'] = df['GDP per Capita'].std() / df['GDP per Capita'].mean()
+
+skew_gdp = sp_stats.skew(df['GDP ($B)'])
+kurt_gdp = sp_stats.kurtosis(df['GDP ($B)'])
+percentiles = np.percentile(df['GDP per Capita'], [25,50,75])
+
+# ----------------- Async Simulations -----------------
+async def simulate_gdp_growth(df):
+    await asyncio.sleep(0)
+    df['Simulated Growth (Normal)'] = df['GDP GROWTH'] + np.random.normal(0,2,len(df))
+    df['Simulated Growth (LogNorm)'] = np.random.lognormal(mean=np.log(df['GDP GROWTH']+1), sigma=0.1)
+    df['Simulated Growth (Triangular)'] = [random.triangular(a-1, a, a+1) for a in df['GDP GROWTH']]
+    return df
+
+async def simulate_inflation(df):
+    await asyncio.sleep(0)
+    df['Simulated Inflation (Exp)'] = np.random.exponential(scale=1.5,len(df))
+    df['Simulated Inflation (Beta)'] = np.random.beta(a=2, b=5, size=len(df))*10
+    return df
+
+async def simulate_unemployment(df):
+    await asyncio.sleep(0)
+    df['Simulated Unemployment (Poisson)'] = np.random.poisson(lam=df['UNEMPLOYMENT'])
+    df['Simulated Unemployment (Binomial)'] = np.random.binomial(n=100, p=df['UNEMPLOYMENT']/100)
+    return df
+
+async def simulate_gdp_shocks(df):
+    await asyncio.sleep(0)
+    df['Simulated GDP ($B)'] = df['GDP ($B)'] * np.random.uniform(0.9,1.1,len(df))
+    df['Simulated GDP (Gamma)'] = np.random.gamma(shape=2, scale=df['GDP ($B)']/1e12, size=len(df))*1e12
+    return df
+
+async def monte_carlo_gdp_growth(df, iterations=1000):
+    await asyncio.sleep(0)
+    simulated_gdp_growth = []
+    for _ in range(iterations):
+        shock = np.random.normal(0,1,len(df))
+        simulated_gdp_growth.append(df['GDP GROWTH'] + shock)
+    df['Monte Carlo GDP Growth Mean'] = pd.DataFrame(simulated_gdp_growth).mean()
+    df['Monte Carlo GDP Growth 5%'] = pd.DataFrame(simulated_gdp_growth).quantile(0.05)
+    df['Monte Carlo GDP Growth 95%'] = pd.DataFrame(simulated_gdp_growth).quantile(0.95)
+    return df
+
+# ----------------- SQLite Storage -----------------
+def save_to_sqlite(df, db_name="economic_data.db", table_name="countries"):
+    conn = sqlite3.connect(db_name)
+    df.to_sql(table_name, conn, if_exists="replace", index=False)
+    conn.commit()
+    conn.close()
+    print(f"\nData saved to SQLite database '{db_name}' in table '{table_name}'.")
+
+# ----------------- Async Main -----------------
+async def main():
+    tasks = [
+        simulate_gdp_growth(df),
+        simulate_inflation(df),
+        simulate_unemployment(df),
+        simulate_gdp_shocks(df),
+        monte_carlo_gdp_growth(df)
+    ]
+    results = await asyncio.gather(*tasks)
+    final_df = results[-1]
+
+    # Correlation matrix
+    cor_matrix = final_df[['GDP GROWTH','UNEMPLOYMENT','INFLATION','GDP per Capita']].corr()
+    print("===== Correlation Matrix =====")
+    print(cor_matrix)
+
+    # Random sample of countries
+    sample_size = 5
+    random_sample = final_df.sample(sample_size)
+    print(f"\n===== Random Sample of {sample_size} Countries =====")
+    print(random_sample[['COUNTRY','GDP ($B)','GDP per Capita','GDP GROWTH']])
+
+    # Save to CSV
+    csv_file = Path("async_advanced_economic_analysis.csv")
+    final_df.to_csv(csv_file,index=False)
+    print(f"\nCSV results saved to {csv_file.resolve()}")
+
+    # Save to SQLite
+    save_to_sqlite(final_df)
+
+# ----------------- Run -----------------
+if __name__ == "__main__":
+    asyncio.run(main())

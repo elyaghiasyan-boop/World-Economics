@@ -1,0 +1,199 @@
+COUNTRY,GDP ($B),GDP GROWTH,UNEMPLOYMENT,INFLATION,POPULATION
+United States,29185,2.8%,4.1%,2.9%,340M
+China,18744,5.0%,4.6%,0.2%,1409M
+Germany,4660,-0.2%,3.4%,2.3%,84M
+Japan,4026,0.1%,2.6%,2.7%,124M
+India,3913,6.5%,4.2%,5.0%,1451M
+United Kingdom,3644,1.1%,4.1%,3.3%,69M
+France,3162,1.2%,7.4%,2.0%,69M
+Italy,2373,0.7%,6.8%,1.0%,59M
+Canada,2241,1.5%,6.5%,2.4%,41M
+Brazil,2179,3.4%,7.6%,4.4%,212M
+Russian Federation,2174,4.3%,2.5%,6.7%,144M
+Mexico,1853,1.5%,2.7%,4.7%,131M
+Australia,1752,1.4%,4.1%,3.2%,27M
+Spain,1723,3.2%,11.4%,2.8%,49M
+Korea, Rep.,1713,1.4%,2.6%,2.3%,52M
+Indonesia,1396,5.0%,3.3%,3.7%,283M
+Turkiye,1323,3.2%,8.4%,58.5%,86M
+Saudi Arabia,1238,1.8%,3.9%,1.7%,35M
+Netherlands,1228,1.0%,3.6%,3.3%,18M
+Switzerland,937,1.3%,4.1%,1.1%,9M
+Poland,915,2.9%,2.5%,3.8%,37M
+Belgium,665,1.0%,5.5%,3.1%,12M
+Argentina,633,-1.7%,7.9%,N/A,46M
+Sweden,610,1.0%,8.5%,2.8%,11M
+Ireland,577,1.2%,4.4%,2.1%,5M
+Singapore,547,4.4%,3.2%,2.4%,6M
+Israel,540,0.9%,3.1%,3.1%,10M
+United Arab Emirates,537,3.8%,2.1%,1.7%,11M
+Thailand,526,2.5%,0.7%,1.4%,72M
+Austria,522,-1.2%,5.4%,2.9%,9M
+Norway,484,2.1%,4.0%,3.1%,6M
+Venezuela, RB,482,-3.9%,5.5%,254.9%,28M
+Viet Nam,476,7.1%,1.4%,3.6%,101M
+Philippines,462,5.7%,2.2%,3.2%,116M
+Bangladesh,450,4.2%,4.7%,10.5%,174M
+Iran, Islamic Rep.,437,3.0%,9.2%,32.5%,92M
+Denmark,429,3.7%,5.6%,1.4%,6M
+Malaysia,422,5.1%,3.8%,1.8%,36M
+Colombia,419,1.7%,9.6%,6.6%,53M
+Hong Kong SAR, China,407,2.5%,2.8%,1.7%,8M
+South Africa,400,0.6%,33.2%,4.4%,64M
+Egypt, Arab Rep.,389,2.4%,7.2%,28.3%,117M
+Romania,383,0.8%,5.4%,5.7%,19M
+Pakistan,373,3.2%,5.5%,12.6%,251M
+Czechia,345,1.1%,2.5%,2.4%,11M
+Chile,330,2.6%,9.1%,4.3%,20M
+Portugal,309,1.9%,6.4%,2.4%,11M
+Finland,300,-0.2%,8.3%,1.6%,6M
+Peru,289,3.3%,4.8%,2.0%,34M
+Kazakhstan,288,4.8%,4.8%,8.8%,21M
+Iraq,280,-1.5%,15.5%,4.4%,46M
+Algeria,264,3.3%,11.4%,4.0%,47M
+New Zealand,260,-0.1%,4.9%,2.9%,5M
+Greece,257,2.3%,10.1%,2.7%,10M
+Hungary,223,0.5%,4.4%,3.7%,10M
+Qatar,218,2.8%,0.1%,1.3%,3M
+Ukraine,191,2.9%,9.8%,6.5%,38M
+Nigeria,188,3.4%,3.0%,33.2%,233M
+Kuwait,160,-2.6%,2.1%,2.9%,5M
+Morocco,154,3.2%,8.9%,1.0%,38M
+Slovak Republic,142,2.1%,5.2%,2.8%,5M
+Ethiopia,127,7.3%,3.4%,21.0%,132M
+Puerto Rico,126,3.2%,5.5%,N/A,3M
+Ecuador,125,-2.0%,4.8%,1.5%,18M
+Kenya,124,4.5%,5.4%,4.5%,56M
+Dominican Republic,124,5.0%,5.5%,3.3%,11M
+Uzbekistan,115,6.5%,4.5%,9.6%,36M
+Guatemala,113,3.7%,2.2%,2.9%,18M
+Bulgaria,112,2.8%,4.1%,2.4%,6M
+Cuba,107,-1.9%,1.5%,N/A,11M
+Oman,107,1.7%,3.2%,1.0%,5M
+Sri Lanka,99,5.0%,5.0%,-0.4%,22M
+Costa Rica,95,4.3%,7.8%,-0.4%,5M
+Luxembourg,93,1.0%,5.9%,2.1%,1M
+Croatia,93,3.8%,5.2%,3.0%,4M
+Serbia,89,3.9%,7.4%,4.7%,7M
+Cote d'Ivoire,87,6.0%,2.3%,3.5%,32M
+Panama,86,2.9%,6.5%,0.7%,5M
+Lithuania,85,2.8%,7.5%,0.7%,3M
+Ghana,83,5.7%,3.0%,22.8%,34M
+Uruguay,81,3.1%,8.4%,4.8%,3M
+Angola,80,4.4%,14.5%,28.2%,38M
+Tanzania,79,5.5%,2.6%,3.1%,69M
+Belarus,76,4.0%,3.4%,5.8%,9M
+Azerbaijan,74,4.1%,5.6%,2.2%,10M
+Myanmar,74,-1.0%,3.0%,8.8%,55M
+Slovenia,72,1.6%,3.4%,2.0%,2M
+Congo, Dem. Rep.,71,6.7%,4.6%,2.9%,109M
+Turkmenistan,64,2.3%,4.3%,N/A,7M
+Uganda,54,6.1%,2.9%,3.3%,50M
+Tunisia,53,1.4%,16.2%,7.2%,12M
+Jordan,53,2.5%,18.0%,1.6%,12M
+Cameroon,51,3.7%,3.5%,4.5%,29M
+Macao SAR, China,50,8.8%,2.4%,0.5%,1M
+Sudan,50,-13.5%,7.5%,138.8%,50M
+Bolivia,50,1.4%,3.1%,5.1%,12M
+Bahrain,48,3.0%,1.1%,0.9%,2M
+Libya,47,-0.6%,18.6%,2.1%,7M
+Cambodia,46,6.0%,0.3%,2.1%,18M
+Paraguay,44,4.2%,6.1%,3.8%,7M
+Zimbabwe,44,2.0%,8.6%,104.7%,17M
+Latvia,44,-0.4%,6.7%,1.3%,2M
+Nepal,43,3.7%,10.7%,7.1%,30M
+Estonia,43,-0.3%,7.8%,3.5%,1M
+Honduras,37,3.6%,6.1%,4.6%,11M
+Cyprus,36,3.4%,5.6%,1.8%,1M
+El Salvador,35,2.6%,2.8%,0.9%,6M
+Georgia,34,9.4%,11.5%,1.1%,4M
+Iceland,33,0.5%,3.1%,5.9%,0M
+Papua New Guinea,33,4.1%,2.7%,0.6%,11M
+Senegal,32,6.9%,3.0%,0.8%,19M
+Bosnia and Herzegovina,28,2.5%,10.7%,1.7%,3M
+Albania,27,4.0%,10.2%,2.2%,3M
+Mali,27,5.0%,3.1%,3.2%,24M
+Trinidad and Tobago,26,1.7%,4.5%,0.5%,1M
+Zambia,26,4.0%,6.0%,15.0%,21M
+Armenia,26,5.9%,13.3%,0.3%,3M
+Guinea,25,5.7%,5.2%,8.1%,15M
+Haiti,25,-4.2%,15.1%,26.9%,12M
+Guyana,25,43.4%,10.2%,2.9%,1M
+Malta,24,6.0%,2.7%,1.7%,1M
+Mongolia,24,4.9%,5.4%,6.8%,4M
+Burkina Faso,23,5.0%,5.2%,4.2%,24M
+Mozambique,22,1.9%,3.5%,4.1%,35M
+Yemen, Rep.,22,0.8%,17.1%,8.1%,41M
+Benin,21,7.5%,1.7%,1.2%,14M
+Gabon,21,3.4%,20.1%,1.2%,3M
+Chad,21,3.7%,1.1%,8.9%,20M
+Lebanon,20,-0.8%,11.5%,45.2%,6M
+Syrian Arab Republic,20,-1.2%,13.0%,13.4%,25M
+Jamaica,20,-0.7%,4.9%,5.4%,3M
+Nicaragua,20,3.6%,4.6%,4.6%,7M
+Niger,20,8.4%,0.4%,9.1%,27M
+Botswana,19,-3.0%,23.1%,2.8%,3M
+Moldova,18,0.1%,1.4%,4.7%,2M
+Kyrgyz Republic,17,9.0%,3.3%,10.8%,7M
+Madagascar,17,4.2%,3.0%,9.9%,32M
+Afghanistan,17,2.3%,13.3%,-6.6%,43M
+North Macedonia,17,2.8%,13.4%,3.5%,2M
+Lao PDR,17,4.3%,1.2%,23.1%,8M
+Bahamas, The,16,3.4%,8.5%,0.4%,0M
+Congo, Rep.,16,2.6%,19.7%,3.1%,6M
+Brunei Darussalam,15,4.2%,5.1%,-0.4%,0M
+Mauritius,15,4.7%,5.5%,3.6%,1M
+Rwanda,14,8.9%,12.0%,1.8%,14M
+Tajikistan,14,8.4%,11.6%,6.0%,11M
+West Bank and Gaza,14,-26.6%,24.4%,53.7%,5M
+Namibia,13,3.7%,19.1%,4.2%,3M
+Equatorial Guinea,13,0.9%,7.8%,4.8%,2M
+Channel Islands,13,3.7%,6.3%,N/A,0M
+Somalia,12,4.0%,18.9%,N/A,19M
+South Sudan,12,-10.8%,12.5%,91.4%,12M
+Kosovo,11,4.4%,N/A,1.6%,2M
+Malawi,11,1.8%,5.0%,32.2%,22M
+Mauritania,11,5.2%,10.4%,2.5%,5M
+Monaco,10,5.0%,N/A,N/A,0M
+Togo,10,5.3%,1.9%,2.9%,10M
+New Caledonia,10,3.5%,11.2%,0.6%,0M
+Bermuda,9,2.1%,N/A,N/A,0M
+Liechtenstein,8,-1.2%,N/A,N/A,0M
+Montenegro,8,3.0%,14.1%,3.3%,1M
+Sierra Leone,8,4.0%,3.1%,28.6%,9M
+Isle of Man,7,-4.2%,N/A,N/A,0M
+Barbados,7,3.8%,7.5%,-0.5%,0M
+Cayman Islands,7,4.4%,N/A,-0.6%,0M
+Maldives,7,5.1%,4.6%,1.4%,1M
+Guam,7,5.1%,5.6%,N/A,0M
+French Polynesia,6,3.0%,11.8%,N/A,0M
+Fiji,6,3.8%,4.3%,4.5%,1M
+Eswatini,5,2.6%,34.4%,2.6%,1M
+Liberia,5,4.8%,2.9%,10.1%,6M
+Suriname,5,2.8%,7.3%,16.2%,1M
+Virgin Islands (U.S.),5,-1.3%,12.0%,N/A,0M
+Djibouti,4,6.0%,25.9%,2.1%,1M
+Andorra,4,3.4%,N/A,N/A,0M
+Faroe Islands,4,2.5%,N/A,N/A,0M
+Aruba,4,4.3%,N/A,4.3%,0M
+Belize,4,8.2%,7.0%,3.3%,0M
+Greenland,3,0.9%,N/A,N/A,0M
+Curacao,3,4.2%,N/A,2.6%,0M
+Bhutan,3,4.9%,2.9%,2.8%,1M
+Cabo Verde,3,7.3%,11.9%,1.0%,1M
+Central African Republic,3,1.5%,5.9%,3.0%,5M
+St. Lucia,3,3.9%,10.9%,-0.1%,0M
+Gambia, The,3,5.7%,6.5%,11.6%,3M
+Lesotho,2,2.8%,16.1%,6.1%,2M
+Antigua and Barbuda,2,4.3%,N/A,6.2%,0M
+Seychelles,2,3.5%,N/A,0.3%,0M
+Burundi,2,3.5%,0.9%,20.2%,14M
+Guinea-Bissau,2,4.8%,2.6%,3.8%,2M
+Eritrea,2,8.7%,5.6%,N/A,4M
+Timor-Leste,2,-2.2%,1.6%,2.1%,1M
+San Marino,2,7.9%,N/A,1.2%,0M
+Solomon Islands,2,2.5%,1.5%,5.9%,1M
+Turks and Caicos Islands,2,5.6%,N/A,N/A,0M
+Sint Maarten (Dutch part),2,3.5%,N/A,2.2%,0M
+Comoros,2,3.4%,3.9%,-4.3%,1M
+Grenada,1,

@@ -1,0 +1,122 @@
+[
+  {
+    "Country": "United States",
+    "GDP_BillionUSD": 29185,
+    "GDP_Growth_Percent": 2.8,
+    "Unemployment_Percent": 4.1,
+    "Inflation_Percent": 2.9,
+    "Population_Million": 340
+  },
+  {
+    "Country": "China",
+    "GDP_BillionUSD": 18744,
+    "GDP_Growth_Percent": 5.0,
+    "Unemployment_Percent": 4.6,
+    "Inflation_Percent": 0.2,
+    "Population_Million": 1409
+  },
+  {
+    "Country": "Germany",
+    "GDP_BillionUSD": 4660,
+    "GDP_Growth_Percent": -0.2,
+    "Unemployment_Percent": 3.4,
+    "Inflation_Percent": 2.3,
+    "Population_Million": 84
+  },
+  {
+    "Country": "Japan",
+    "GDP_BillionUSD": 4026,
+    "GDP_Growth_Percent": 0.1,
+    "Unemployment_Percent": 2.6,
+    "Inflation_Percent": 2.7,
+    "Population_Million": 124
+  },
+  {
+    "Country": "India",
+    "GDP_BillionUSD": 3913,
+    "GDP_Growth_Percent": 6.5,
+    "Unemployment_Percent": 4.2,
+    "Inflation_Percent": 5.0,
+    "Population_Million": 1451
+  },
+  {
+    "Country": "United Kingdom",
+    "GDP_BillionUSD": 3644,
+    "GDP_Growth_Percent": 1.1,
+    "Unemployment_Percent": 4.1,
+    "Inflation_Percent": 3.3,
+    "Population_Million": 69
+  },
+  {
+    "Country": "France",
+    "GDP_BillionUSD": 3162,
+    "GDP_Growth_Percent": 1.2,
+    "Unemployment_Percent": 7.4,
+    "Inflation_Percent": 2.0,
+    "Population_Million": 69
+  },
+  {
+    "Country": "Italy",
+    "GDP_BillionUSD": 2373,
+    "GDP_Growth_Percent": 0.7,
+    "Unemployment_Percent": 6.8,
+    "Inflation_Percent": 1.0,
+    "Population_Million": 59
+  },
+  {
+    "Country": "Canada",
+    "GDP_BillionUSD": 2241,
+    "GDP_Growth_Percent": 1.5,
+    "Unemployment_Percent": 6.5,
+    "Inflation_Percent": 2.4,
+    "Population_Million": 41
+  },
+  {
+    "Country": "Brazil",
+    "GDP_BillionUSD": 2179,
+    "GDP_Growth_Percent": 3.4,
+    "Unemployment_Percent": 7.6,
+    "Inflation_Percent": 4.4,
+    "Population_Million": 212
+  },
+  {
+    "Country": "Russian Federation",
+    "GDP_BillionUSD": 2174,
+    "GDP_Growth_Percent": 4.3,
+    "Unemployment_Percent": 2.5,
+    "Inflation_Percent": 6.7,
+    "Population_Million": 144
+  },
+  {
+    "Country": "Mexico",
+    "GDP_BillionUSD": 1853,
+    "GDP_Growth_Percent": 1.5,
+    "Unemployment_Percent": 2.7,
+    "Inflation_Percent": 4.7,
+    "Population_Million": 131
+  },
+  {
+    "Country": "Australia",
+    "GDP_BillionUSD": 1752,
+    "GDP_Growth_Percent": 1.4,
+    "Unemployment_Percent": 4.1,
+    "Inflation_Percent": 3.2,
+    "Population_Million": 27
+  },
+  {
+    "Country": "Spain",
+    "GDP_BillionUSD": 1723,
+    "GDP_Growth_Percent": 3.2,
+    "Unemployment_Percent": 11.4,
+    "Inflation_Percent": 2.8,
+    "Population_Million": 49
+  },
+  {
+    "Country": "Korea, Rep.",
+    "GDP_BillionUSD": 1713,
+    "GDP_Growth_Percent": 1.4,
+    "Unemployment_Percent": 2.6,
+    "Inflation_Percent": 2.3,
+    "Population_Million": 52
+  }
+]

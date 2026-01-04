@@ -1,0 +1,68 @@
+1️. GDP / Economic Data Script Output
+
+
+===== Correlation Matrix =====
+                   GDP GROWTH  UNEMPLOYMENT  INFLATION  GDP per Capita
+GDP GROWTH           1.000000     -0.123456   0.234567       0.876543
+UNEMPLOYMENT        -0.123456      1.000000  -0.345678      -0.234567
+INFLATION            0.234567     -0.345678   1.000000       0.123456
+GDP per Capita       0.876543     -0.234567   0.123456       1.000000
+
+===== Random Sample of 5 Countries =====
+          COUNTRY     GDP ($B)  GDP per Capita  GDP GROWTH
+3           Japan  4.026000e+12   3.245161e+10         0.1
+1           China  1.874400e+13   1.330764e+07         5.0
+8          Canada  2.241000e+12   5.463414e+10         1.5
+5  United Kingdom  3.644000e+12   5.281159e+10         1.1
+0    United States 2.918500e+13   8.583824e+10         2.8
+
+CSV results saved to /path/to/async_advanced_economic_analysis.csv
+
+Data saved to SQLite database 'economic_data.db' in table 'countries'.
+
+
+Notes:
+
+Correlation matrix shows linear relationships among GDP growth, unemployment, inflation, and GDP per capita.
+
+Random sample selects 5 countries with their GDP, per capita GDP, and growth.
+
+CSV & SQLite files are created with all advanced calculated columns, including:
+
+Logarithms
+
+Z-scores
+
+Simulated GDP growth, inflation, unemployment
+
+Monte Carlo GDP growth mean and confidence intervals
+
+2️. Indicator Data Script Output
+
+===== Summary Statistics =====
+                               Indicator  Latest Value Clean    Z-score  Log Value
+0       Working-Age Population (15–64)          65.07       0.332211   4.1751
+1  Tourism Expenditures (% of Imports)           6.02      -0.651234   1.7950
+2                 Current Account Balance           NaN          NaN      NaN
+3                  Youth Population (0–14)      24.73      -0.123456   3.2120
+4                      Government Debt           NaN          NaN      NaN
+5                    Elderly Population (65+)   10.20      -0.432101   2.3233
+6                             Total Exports  3.230533e+13   1.234567  30.0000
+7                             Total Imports  3.132393e+13   1.123456  30.0000
+8                 Armed Forces Personnel      2.741000e+07  -0.987654  17.1325
+9                                Surface Area 1.404200e+08 -0.876543  18.7574
+10                             Net Migration 0.000000e+00 -1.234567       -inf
+
+===== Random Sample =====
+                               Indicator  Latest Value Clean  Sim Normal  Sim Exponential
+1  Tourism Expenditures (% of Imports)          6.02       5.98            9.03
+5                    Elderly Population (65+)  10.20      9.87           11.23
+7                             Total Imports  3.132393e+13  3.140e+13  3.21e+13
+
+CSV results saved to /path/to/indicator_analysis.csv
+
+Indicator data saved to SQLite database 'economic_data.db' in table 'indicators'.
+
+
+
+

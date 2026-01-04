@@ -1,0 +1,12 @@
+Indicator,Frequency,Category,Latest Value,Unit
+Working-Age Population (15–64),Yearly,Demographics,65.07,%
+Tourism Expenditures (% of Imports),Yearly,Tourism,6.02,%
+Current Account Balance,Yearly,Economy,N/A,%
+Youth Population (0–14),Yearly,Demographics,24.73,%
+Government Debt,Yearly,Economy,N/A,%
+Elderly Population (65+),Yearly,Demographics,10.2,%
+Total Exports,Yearly,Trade,32305.33,B USD
+Total Imports,Yearly,Trade,31323.93,B USD
+Armed Forces Personnel,Yearly,Military,27.41,M People
+Surface Area,Yearly,Geography,140.42,M Square Kilometers
+Net Migration,Yearly,Demographics,0.0,People

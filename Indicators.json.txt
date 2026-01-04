@@ -1,0 +1,142 @@
+[
+  {
+    "Indicator": "Population",
+    "Frequency": "Yearly",
+    "Category": "Demographics",
+    "Latest_Value": 8.14,
+    "Unit": "B People"
+  },
+  {
+    "Indicator": "Military Expenditure",
+    "Frequency": "Yearly",
+    "Category": "Military",
+    "Latest_Value": 2386.62,
+    "Unit": "B USD"
+  },
+  {
+    "Indicator": "Life expectancy at birth",
+    "Frequency": "Yearly",
+    "Category": "Demographics",
+    "Latest_Value": 73.33,
+    "Unit": "years"
+  },
+  {
+    "Indicator": "Population Density",
+    "Frequency": "Yearly",
+    "Category": "Demographics",
+    "Latest_Value": 61.59,
+    "Unit": "People per sq. km"
+  },
+  {
+    "Indicator": "International Tourist Arrivals",
+    "Frequency": "Yearly",
+    "Category": "Tourism",
+    "Latest_Value": 2.40,
+    "Unit": "B People"
+  },
+  {
+    "Indicator": "Area",
+    "Frequency": "Yearly",
+    "Category": "Geography",
+    "Latest_Value": 140.42,
+    "Unit": "M Square Kilometers"
+  },
+  {
+    "Indicator": "Military Expenditure (% of GDP)",
+    "Frequency": "Yearly",
+    "Category": "Military",
+    "Latest_Value": 2.36,
+    "Unit": "%"
+  },
+  {
+    "Indicator": "Population Growth (Annual %)",
+    "Frequency": "Yearly",
+    "Category": "Demographics",
+    "Latest_Value": 0.96,
+    "Unit": "%"
+  },
+  {
+    "Indicator": "International Tourist Departures",
+    "Frequency": "Yearly",
+    "Category": "Tourism",
+    "Latest_Value": 2.03,
+    "Unit": "B People"
+  },
+  {
+    "Indicator": "GDP (Current US$)",
+    "Frequency": "Yearly",
+    "Category": "Economy",
+    "Latest_Value": 111326.37,
+    "Unit": "B USD"
+  },
+  {
+    "Indicator": "Military Expenditure (% of Gov Spending)",
+    "Frequency": "Yearly",
+    "Category": "Military",
+    "Latest_Value": 6.72,
+    "Unit": "%"
+  },
+  {
+    "Indicator": "International Tourism Receipts",
+    "Frequency": "Yearly",
+    "Category": "Tourism",
+    "Latest_Value": 1863.07,
+    "Unit": "B USD"
+  },
+  {
+    "Indicator": "GDP Growth Rate",
+    "Frequency": "Yearly",
+    "Category": "Economy",
+    "Latest_Value": 2.86,
+    "Unit": "%"
+  },
+  {
+    "Indicator": "GDP per Capita (Current US$)",
+    "Frequency": "Yearly",
+    "Category": "Economy",
+    "Latest_Value": 13.63,
+    "Unit": "K USD"
+  },
+  {
+    "Indicator": "GDP, PPP (Current International $)",
+    "Frequency": "Yearly",
+    "Category": "Economy",
+    "Latest_Value": 198699.41,
+    "Unit": "B International $"
+  },
+  {
+    "Indicator": "Fertility Rate",
+    "Frequency": "Yearly",
+    "Category": "Demographics",
+    "Latest_Value": 2.2,
+    "Unit": "Births per woman"
+  },
+  {
+    "Indicator": "International Tourism Expenditures",
+    "Frequency": "Yearly",
+    "Category": "Tourism",
+    "Latest_Value": 1439.12,
+    "Unit": "B USD"
+  },
+  {
+    "Indicator": "Unemployment Rate",
+    "Frequency": "Yearly",
+    "Category": "Labor",
+    "Latest_Value": 4.89,
+    "Unit": "%"
+  },
+  {
+    "Indicator": "Tourism Receipts (% of Exports)",
+    "Frequency": "Yearly",
+    "Category": "Tourism",
+    "Latest_Value": 7.39,
+    "Unit": "%"
+  },
+  {
+    "Indicator": "Inflation Rate",
+    "Frequency": "Yearly",
+    "Category": "Prices",
+    "Latest_Value": 3.01,
+    "Unit": "%"
+  }
+]
